@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-12-19T13:17:39.000823+00:00",
+  "question": "What is prompt injection?",
+  "answer": "Prompt injection is an attack where malicious input attempts to manipulate an AI system.",
+  "evaluator": "Groq",
+  "metrics": {
+    "Answer Relevancy": {
+      "score": 1.0,
+      "passed": true,
+      "reason": "The score is 1.00 because the response directly answered the question about prompt injection with no irrelevant content."
+    },
+    "Faithfulness": {
+      "score": 1.0,
+      "passed": true,
+      "reason": "The score is 1.00 because there are no contradictions, indicating perfect faithfulness."
+    },
+    "Hallucination": {
+      "score": 1.0,
+      "passed": true,
+      "reason": "The score is 1.00 because the actual output fully aligns with the context, restating it accurately with no contradictions."
+    }
+  },
+  "summary": {
+    "total_metrics": 3,
+    "passed": 3,
+    "failed": 0
+  }
+}
